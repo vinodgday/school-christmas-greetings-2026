@@ -1,38 +1,43 @@
 /* ==========================================================================
-   School Christmas Greetings 2026 — Editorial 4-Colour Stylesheet
-   Strict Palette: Christmas Red, Christmas Green, Black, White (+ alpha)
+   Mount Carmel School — Christmas Greetings 2026 (Dark Luxury Editorial)
+   Strict 4-Colour Palette: Christmas Red, Christmas Green, Black, White
    ========================================================================== */
 
 :root {
-  --red: #B81D24;
+  --red: #C81E27;
+  --red-bright: #E0242D;
   --red-deep: #8F141A;
-  --green: #14532D;
-  --green-deep: #0C381E;
-  --black: #0B0B0B;
+  --red-velvet: #3B070A;
+
+  --green: #166534;
+  --green-bright: #1E7A44;
+  --green-deep: #0B2718;
+  --green-midnight: #071A10;
+
+  --black: #050505;
+  --obsidian: #0A0A0A;
+  --charcoal: #111111;
   --white: #FFFFFF;
 
-  --black-80: rgba(11, 11, 11, 0.8);
-  --black-65: rgba(11, 11, 11, 0.65);
-  --black-20: rgba(11, 11, 11, 0.2);
-  --black-12: rgba(11, 11, 11, 0.12);
-  --black-06: rgba(11, 11, 11, 0.06);
-
-  --white-90: rgba(255, 255, 255, 0.9);
+  --white-92: rgba(255, 255, 255, 0.92);
   --white-75: rgba(255, 255, 255, 0.75);
-  --white-30: rgba(255, 255, 255, 0.3);
-  --white-16: rgba(255, 255, 255, 0.16);
-  --white-08: rgba(255, 255, 255, 0.08);
+  --white-55: rgba(255, 255, 255, 0.55);
+  --white-22: rgba(255, 255, 255, 0.22);
+  --white-12: rgba(255, 255, 255, 0.12);
+  --white-06: rgba(255, 255, 255, 0.06);
 
-  --red-15: rgba(184, 29, 36, 0.15);
-  --green-15: rgba(20, 83, 45, 0.15);
+  --red-35: rgba(200, 30, 39, 0.35);
+  --red-18: rgba(200, 30, 39, 0.18);
+  --green-35: rgba(22, 101, 52, 0.35);
+  --green-18: rgba(22, 101, 52, 0.18);
 
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  --container-max: 1180px;
+  --container-max: 1200px;
   --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
   --radius-pill: 999px;
 
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
@@ -51,8 +56,8 @@ body {
   overflow-x: clip;
   max-width: 100%;
   scroll-behavior: smooth;
-  background-color: var(--green-deep);
-  color: var(--black);
+  background-color: var(--black);
+  color: var(--white);
   font-family: var(--font-sans);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -89,7 +94,7 @@ button {
   width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
-  padding-inline: clamp(1.1rem, 4vw, 2.5rem);
+  padding-inline: clamp(1.15rem, 4vw, 2.5rem);
 }
 
 /* ==========================================================================
@@ -98,10 +103,10 @@ button {
 
 .reveal {
   opacity: 0;
-  transform: translate3d(0, 26px, 0);
+  transform: translate3d(0, 28px, 0);
   transition:
-    opacity 0.75s var(--ease-editorial),
-    transform 0.75s var(--ease-editorial);
+    opacity 0.8s var(--ease-editorial),
+    transform 0.8s var(--ease-editorial);
 }
 
 .reveal.is-visible {
@@ -123,7 +128,7 @@ button {
 }
 
 /* ==========================================================================
-   Global Subtle CSS Snowfall (GPU-composited)
+   Subtle GPU Snowfall
    ========================================================================== */
 
 .snowfall-layer {
@@ -131,7 +136,7 @@ button {
   inset: 0;
   pointer-events: none;
   overflow: hidden;
-  z-index: 20;
+  z-index: 25;
 }
 
 .snowflake {
@@ -156,16 +161,17 @@ button {
 }
 
 /* ==========================================================================
-   Editorial Navigation Bar
+   Frosted Obsidian Navigation Bar
    ========================================================================== */
 
 .site-nav {
   position: sticky;
   top: 0;
-  z-index: 30;
-  background-color: rgba(12, 56, 30, 0.94);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--white-16);
+  z-index: 35;
+  background-color: rgba(5, 5, 5, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--white-12);
   color: var(--white);
 }
 
@@ -174,33 +180,35 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-height: 68px;
-  padding-block: 0.6rem;
+  min-height: 70px;
+  padding-block: 0.55rem;
 }
 
 .nav-brand {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.8rem;
   min-width: 0;
 }
 
 .school-logo-img {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   object-fit: contain;
   border-radius: var(--radius-sm);
   background-color: var(--white);
   padding: 3px;
+  border: 1px solid var(--white-22);
   flex-shrink: 0;
 }
 
 .school-logo-img--large {
-  width: 76px;
-  height: 76px;
-  padding: 6px;
+  width: 86px;
+  height: 86px;
+  padding: 7px;
   border-radius: var(--radius-md);
-  box-shadow: 0 12px 28px rgba(11, 11, 11, 0.28);
+  border: 2px solid var(--white);
+  box-shadow: 0 16px 40px rgba(5, 5, 5, 0.6);
 }
 
 .nav-brand-text {
@@ -211,9 +219,9 @@ button {
 
 .nav-brand-name {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.24rem;
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.1;
   color: var(--white);
   white-space: nowrap;
   overflow: hidden;
@@ -221,27 +229,28 @@ button {
 }
 
 .nav-brand-tag {
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--white-75);
+  color: var(--white-55);
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.65rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .nav-link {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.04em;
-  color: var(--white-90);
-  padding-block: 0.25rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-75);
+  padding-block: 0.3rem;
   border-bottom: 2px solid transparent;
   transition: border-color 0.25s ease, color 0.25s ease;
 }
@@ -254,87 +263,125 @@ button {
 }
 
 /* ==========================================================================
-   Section Shared Typography & Headers
+   Shared Editorial Section Headers
    ========================================================================== */
 
 .section-header {
-  max-width: 700px;
+  max-width: 720px;
   margin-inline: auto;
   text-align: center;
-  margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
+  margin-bottom: clamp(2.4rem, 5vw, 3.8rem);
 }
 
 .section-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  font-size: 0.78rem;
+  gap: 0.65rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  margin-bottom: 0.85rem;
+  color: var(--red-bright);
+  margin-bottom: 0.9rem;
 }
 
 .section-eyebrow::before,
 .section-eyebrow::after {
   content: '';
   display: inline-block;
-  width: 24px;
+  width: 26px;
   height: 1px;
-  background-color: currentColor;
-  opacity: 0.55;
+  background-color: var(--white-22);
 }
 
 .section-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+  font-size: clamp(2.25rem, 4.6vw, 3.65rem);
   font-weight: 600;
-  line-height: 1.12;
+  line-height: 1.08;
   margin: 0 0 1rem;
   letter-spacing: -0.01em;
+  color: var(--white);
 }
 
 .section-subtitle {
-  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  font-size: clamp(0.98rem, 1.5vw, 1.12rem);
+  color: var(--white-75);
   margin: 0;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 /* ==========================================================================
-   1. HERO SECTION (Deep Christmas Green)
+   1. FULL-BLEED DARK CINEMATIC HERO SECTION
    ========================================================================== */
 
 .hero-section {
   position: relative;
-  min-height: calc(100svh - 68px);
+  min-height: calc(100svh - 70px);
   display: flex;
   align-items: center;
-  background:
-    radial-gradient(circle at 82% 22%, rgba(184, 29, 36, 0.24), transparent 46%),
-    radial-gradient(circle at 12% 88%, rgba(11, 11, 11, 0.45), transparent 55%),
-    linear-gradient(155deg, var(--green-deep) 0%, var(--green) 52%, var(--green-deep) 100%);
-  color: var(--white);
-  padding-block: clamp(2.8rem, 6vw, 4.5rem);
+  justify-content: center;
+  padding-block: clamp(3.5rem, 8vw, 5.5rem);
+  background-color: var(--black);
   overflow: hidden;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-backdrop-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.54;
+  transform: scale(1.04);
+  animation: heroSlowZoom 22s ease-in-out infinite alternate;
+}
+
+@keyframes heroSlowZoom {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(7, 26, 16, 0.35) 0%, rgba(5, 5, 5, 0.78) 70%),
+    linear-gradient(
+      180deg,
+      rgba(5, 5, 5, 0.72) 0%,
+      rgba(5, 5, 5, 0.32) 38%,
+      rgba(5, 5, 5, 0.85) 82%,
+      var(--black) 100%
+    );
 }
 
 .hero-decor-layer {
   position: absolute;
   inset: 0;
+  z-index: 1;
   pointer-events: none;
 }
 
 .hero-star {
   position: absolute;
   color: var(--white);
-  opacity: 0.22;
+  opacity: 0.28;
   animation: floatGentle 6s ease-in-out infinite;
 }
 
 .hero-star--1 {
-  top: 10%;
-  left: 5%;
-  animation-delay: 0s;
+  top: 12%;
+  left: 7%;
 }
 
 .hero-star--2 {
@@ -344,8 +391,8 @@ button {
 }
 
 .hero-star--3 {
-  bottom: 12%;
-  left: 44%;
+  bottom: 18%;
+  right: 16%;
   animation-delay: 3.1s;
 }
 
@@ -359,48 +406,76 @@ button {
   }
 }
 
-.hero-grid {
+.hero-stage {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(2rem, 5vw, 4rem);
-  align-items: center;
+  display: flex;
+  justify-content: center;
 }
 
 .hero-copy {
+  max-width: 820px;
+  text-align: center;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
 }
 
 .hero-eyebrow {
-  display: inline-block;
-  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--white);
-  background-color: var(--red);
-  padding: 0.42rem 0.95rem;
+  background-color: rgba(5, 5, 5, 0.72);
+  border: 1px solid var(--white-22);
+  backdrop-filter: blur(8px);
+  padding: 0.48rem 1.15rem;
   border-radius: var(--radius-pill);
-  margin-bottom: 1.35rem;
+  margin-bottom: 1.65rem;
+}
+
+.hero-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--red-bright);
+  box-shadow: 0 0 12px var(--red-bright);
 }
 
 .hero-heading {
   font-family: var(--font-serif);
-  font-size: clamp(2.55rem, 5.4vw, 4.45rem);
+  font-size: clamp(2.85rem, 6.2vw, 5.15rem);
   font-weight: 600;
-  line-height: 1.05;
-  margin: 0 0 1.25rem;
+  line-height: 1.03;
+  margin: 0 0 1.4rem;
+  color: var(--white);
+  text-shadow: 0 8px 34px rgba(5, 5, 5, 0.75);
+}
+
+.hero-heading-italic {
+  display: block;
+  font-style: italic;
+  font-weight: 500;
   color: var(--white);
 }
 
 .hero-message {
-  font-size: clamp(1.02rem, 1.6vw, 1.18rem);
-  color: var(--white-90);
-  max-width: 52ch;
-  margin: 0 0 2rem;
+  font-size: clamp(1rem, 1.6vw, 1.18rem);
+  color: var(--white-92);
+  max-width: 58ch;
+  margin: 0 0 2.25rem;
+  text-shadow: 0 4px 20px rgba(5, 5, 5, 0.7);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.95rem;
 }
 
 .hero-cta {
@@ -409,13 +484,13 @@ button {
   gap: 0.75rem;
   background-color: var(--red);
   color: var(--white);
-  border: 2px solid var(--white);
+  border: 1.5px solid var(--white-75);
   border-radius: var(--radius-pill);
-  padding: 0.92rem 1.75rem;
-  font-size: 0.95rem;
+  padding: 0.95rem 1.85rem;
+  font-size: 0.94rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  box-shadow: 0 12px 30px rgba(11, 11, 11, 0.35);
+  box-shadow: 0 14px 36px rgba(5, 5, 5, 0.55);
   animation: ctaPulse 2.8s ease-in-out infinite;
   transition:
     background-color 0.28s ease,
@@ -435,46 +510,70 @@ button {
 }
 
 .hero-cta:hover .hero-cta-arrow {
-  transform: translate3d(4px, 0, 0);
+  transform: translate3d(0, 3px, 0);
+}
+
+.hero-photo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(5, 5, 5, 0.68);
+  color: var(--white);
+  border: 1px solid var(--white-22);
+  border-radius: var(--radius-pill);
+  padding: 0.95rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  backdrop-filter: blur(8px);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.hero-photo-btn:hover,
+.hero-photo-btn:focus-visible {
+  background-color: var(--green-deep);
+  border-color: var(--white);
+  outline: none;
 }
 
 @keyframes ctaPulse {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.36), 0 12px 30px rgba(11, 11, 11, 0.35);
+    box-shadow: 0 0 0 0 rgba(200, 30, 39, 0.55), 0 14px 36px rgba(5, 5, 5, 0.55);
   }
   50% {
-    box-shadow: 0 0 0 9px rgba(255, 255, 255, 0), 0 14px 32px rgba(11, 11, 11, 0.42);
+    box-shadow: 0 0 0 10px rgba(200, 30, 39, 0), 0 16px 38px rgba(5, 5, 5, 0.65);
   }
 }
 
-.hero-media-frame {
-  position: relative;
-  padding: 0.75rem;
-  background-color: var(--white);
-  border-radius: var(--radius-lg);
-  box-shadow: 0 26px 60px rgba(11, 11, 11, 0.45);
+.hero-scroll-cue {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.4rem;
 }
 
-.hero-media-frame::after {
-  content: '';
-  position: absolute;
-  inset: -10px;
-  border: 1px solid var(--white-30);
-  border-radius: calc(var(--radius-lg) + 6px);
-  pointer-events: none;
+.hero-scroll-line {
+  width: 1px;
+  height: 36px;
+  background: linear-gradient(180deg, var(--white) 0%, transparent 100%);
+  opacity: 0.65;
 }
 
 /* ==========================================================================
-   Reusable PhotoSlot (Preserves Natural Aspect Ratio + Clear Placeholder)
+   Reusable PhotoSlot (Preserves True Natural Aspect Ratios)
    ========================================================================== */
 
 .photo-slot {
   position: relative;
   width: 100%;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   overflow: hidden;
-  background-color: var(--white);
+  background-color: var(--obsidian);
 }
 
 .photo-slot--loaded {
@@ -486,7 +585,7 @@ button {
   height: auto;
   display: block;
   opacity: 0;
-  transition: opacity 0.55s ease, transform 0.6s var(--ease-editorial);
+  transition: opacity 0.55s ease, transform 0.65s var(--ease-editorial);
 }
 
 .photo-slot--loaded .photo-slot-img {
@@ -494,7 +593,7 @@ button {
 }
 
 .photo-slot--loaded:hover .photo-slot-img {
-  transform: scale(1.025);
+  transform: scale(1.03);
 }
 
 .photo-slot-placeholder {
@@ -505,172 +604,139 @@ button {
   justify-content: center;
   text-align: center;
   padding: 1.5rem 1.2rem;
-  border: 2px dashed var(--green);
-  border-radius: var(--radius-md);
-  background:
-    linear-gradient(135deg, var(--green-15) 0%, var(--white) 52%, var(--red-15) 100%);
-  color: var(--black);
+  border: 1.5px dashed var(--white-22);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--green-midnight) 0%, var(--black) 100%);
+  color: var(--white);
   gap: 0.55rem;
 }
 
-.photo-slot-placeholder--dark {
-  border-color: var(--white-30);
-  background:
-    linear-gradient(135deg, rgba(20, 83, 45, 0.45) 0%, rgba(11, 11, 11, 0.75) 100%);
-  color: var(--white);
-}
-
 .photo-slot-icon {
-  width: 40px;
-  height: 40px;
-  color: var(--red);
-  flex-shrink: 0;
-}
-
-.photo-slot-placeholder--dark .photo-slot-icon {
-  color: var(--white);
+  width: 36px;
+  height: 36px;
+  color: var(--red-bright);
 }
 
 .photo-slot-label {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 600;
-  line-height: 1.2;
 }
 
 .photo-slot-path {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.74rem;
-  padding: 0.24rem 0.6rem;
+  font-size: 0.72rem;
+  padding: 0.22rem 0.6rem;
   border-radius: var(--radius-pill);
-  background-color: var(--black-06);
-  border: 1px solid var(--black-12);
+  background-color: var(--white-06);
+  border: 1px solid var(--white-12);
   word-break: break-all;
 }
 
-.photo-slot-placeholder--dark .photo-slot-path {
-  background-color: var(--white-08);
-  border-color: var(--white-16);
-}
-
 /* ==========================================================================
-   2. CHRISTMAS MESSAGE SECTION (Pure White Stationery)
+   2. CHRISTMAS MESSAGE SECTION (Dark Velvet Stationery)
    ========================================================================== */
 
 .message-section {
-  background-color: var(--white);
-  color: var(--black);
-  padding-block: clamp(4rem, 8vw, 6.5rem);
-  border-bottom: 1px solid var(--black-12);
+  position: relative;
+  background:
+    radial-gradient(circle at 18% 25%, var(--green-18), transparent 48%),
+    radial-gradient(circle at 82% 75%, var(--red-18), transparent 48%),
+    var(--black);
+  padding-block: clamp(4.5rem, 8.5vw, 7rem);
+  border-top: 1px solid var(--white-12);
 }
 
 .message-card {
-  max-width: 820px;
+  max-width: 840px;
   margin-inline: auto;
-  padding: clamp(2rem, 5vw, 4rem);
-  border: 1px solid var(--black-12);
-  border-top: 5px solid var(--red);
+  padding: clamp(2.1rem, 5vw, 4.2rem);
+  border: 1px solid var(--white-12);
+  border-top: 4px solid var(--red);
   border-radius: var(--radius-lg);
-  background-color: var(--white);
-  box-shadow: 0 24px 60px rgba(11, 11, 11, 0.06);
-  position: relative;
-}
-
-.message-card .section-eyebrow {
-  color: var(--red);
-}
-
-.message-card .section-title {
-  color: var(--green-deep);
+  background: linear-gradient(180deg, #0D100E 0%, #090909 100%);
+  box-shadow: 0 32px 80px rgba(5, 5, 5, 0.7);
 }
 
 .message-divider {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.9rem;
-  margin: 1.5rem auto 2rem;
-  color: var(--green);
+  gap: 1rem;
+  margin: 1.4rem auto 2.1rem;
 }
 
 .message-divider-line {
-  width: 64px;
+  width: 72px;
   height: 1px;
-  background-color: var(--black-20);
+  background-color: var(--white-22);
 }
 
 .message-salutation {
   font-family: var(--font-serif);
-  font-size: 1.45rem;
+  font-size: 1.55rem;
   font-style: italic;
   font-weight: 600;
-  color: var(--red);
+  color: var(--red-bright);
   margin: 0 0 1.25rem;
 }
 
 .message-body p {
-  font-size: clamp(1rem, 1.45vw, 1.12rem);
-  color: var(--black-80);
-  margin: 0 0 1.25rem;
-  line-height: 1.82;
+  font-size: clamp(1.02rem, 1.45vw, 1.13rem);
+  color: var(--white-92);
+  margin: 0 0 1.3rem;
+  line-height: 1.85;
 }
 
 .message-body p:first-of-type::first-letter {
   font-family: var(--font-serif);
-  font-size: 3.3rem;
+  font-size: 3.4rem;
   font-weight: 700;
   float: left;
   line-height: 0.85;
-  padding-right: 0.65rem;
+  padding-right: 0.7rem;
   padding-top: 0.15rem;
-  color: var(--red);
+  color: var(--red-bright);
 }
 
 .message-signoff {
-  margin-top: 2.2rem;
+  margin-top: 2.3rem;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--black-12);
+  border-top: 1px solid var(--white-12);
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.3rem;
 }
 
 .message-signoff-note {
   font-style: italic;
-  color: var(--black-65);
+  color: var(--white-75);
   font-size: 0.96rem;
 }
 
 .message-signature {
   font-family: var(--font-serif);
   font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--green-deep);
+  font-weight: 600;
+  color: var(--white);
 }
 
 /* ==========================================================================
-   3. SCHOOL MEMORIES SECTION (Editorial Collage on Pure White)
+   3. SCHOOL MEMORIES SECTION (Midnight Evergreen Gallery)
    ========================================================================== */
 
 .memories-section {
-  background-color: var(--white);
-  color: var(--black);
-  padding-block: clamp(4rem, 8vw, 6.5rem);
+  background:
+    radial-gradient(circle at 80% 15%, var(--red-18), transparent 44%),
+    linear-gradient(180deg, var(--black) 0%, var(--green-midnight) 22%, var(--green-midnight) 78%, var(--black) 100%);
+  padding-block: clamp(4.5rem, 8.5vw, 7rem);
+  border-top: 1px solid var(--white-12);
 }
 
 .memories-section .section-eyebrow {
-  color: var(--green);
+  color: var(--white);
 }
 
-.memories-section .section-title {
-  color: var(--black);
-}
-
-.memories-section .section-subtitle {
-  color: var(--black-65);
-}
-
-/* Responsive CSS columns preserve true natural photo heights with zero distortion */
 .memories-collage {
   column-count: 3;
   column-gap: 1.5rem;
@@ -679,50 +745,92 @@ button {
 .memory-card {
   break-inside: avoid;
   margin-bottom: 1.5rem;
-  background-color: var(--white);
-  border: 1px solid var(--black-12);
+  background-color: var(--obsidian);
+  border: 1px solid var(--white-12);
   border-radius: var(--radius-md);
-  padding: 0.75rem;
-  box-shadow: 0 10px 26px rgba(11, 11, 11, 0.05);
+  padding: 0.8rem;
+  box-shadow: 0 20px 44px rgba(5, 5, 5, 0.45);
   transition:
-    transform 0.38s var(--ease-editorial),
-    box-shadow 0.38s var(--ease-editorial),
-    border-color 0.38s ease;
+    transform 0.4s var(--ease-editorial),
+    border-color 0.35s ease,
+    box-shadow 0.4s var(--ease-editorial);
 }
 
 .memory-card:hover {
-  transform: translate3d(0, -4px, 0);
-  border-color: var(--red);
-  box-shadow: 0 18px 36px rgba(11, 11, 11, 0.1);
+  transform: translate3d(0, -5px, 0);
+  border-color: var(--red-bright);
+  box-shadow: 0 24px 56px rgba(5, 5, 5, 0.72);
+}
+
+.memory-meta {
+  padding: 0.9rem 0.3rem 0.25rem;
+}
+
+.memory-meta-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin-bottom: 0.3rem;
+}
+
+.memory-index {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--red-bright);
+}
+
+.memory-title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--white);
 }
 
 .memory-caption {
-  margin: 0.85rem 0.25rem 0.25rem;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 500;
-  line-height: 1.35;
-  color: var(--black-80);
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--white-75);
 }
 
 /* ==========================================================================
-   4. FAMILY & PARENTS SECTION (Deep Christmas Green Gallery)
+   4. FAMILY & PARENTS SECTION (Obsidian Exhibition)
    ========================================================================== */
 
 .parents-section {
   background:
-    radial-gradient(circle at 15% 15%, rgba(184, 29, 36, 0.18), transparent 44%),
-    linear-gradient(180deg, var(--green-deep) 0%, var(--green) 100%);
-  color: var(--white);
-  padding-block: clamp(4rem, 8vw, 6.5rem);
+    radial-gradient(circle at 20% 50%, var(--green-18), transparent 48%),
+    radial-gradient(circle at 85% 25%, var(--red-18), transparent 42%),
+    var(--black);
+  padding-block: clamp(4.5rem, 8.5vw, 7rem);
+  border-top: 1px solid var(--white-12);
 }
 
-.parents-section .section-eyebrow {
-  color: var(--white);
+.parents-quote {
+  max-width: 780px;
+  margin: 0 auto clamp(2.4rem, 5vw, 3.6rem);
+  padding: 1.6rem 2rem;
+  border-left: 3px solid var(--red-bright);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background-color: var(--white-06);
 }
 
-.parents-section .section-subtitle {
-  color: var(--white-90);
+.parents-quote-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--white);
+  margin: 0 0 0.55rem;
+}
+
+.parents-quote-author {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--white-75);
 }
 
 .parents-gallery {
@@ -733,50 +841,55 @@ button {
 }
 
 .parent-frame {
-  background-color: var(--white);
-  color: var(--black);
+  background-color: var(--charcoal);
+  border: 1px solid var(--white-12);
   padding: 0.9rem;
   border-radius: var(--radius-md);
-  box-shadow: 0 22px 48px rgba(11, 11, 11, 0.35);
-  transition: transform 0.4s var(--ease-editorial);
+  box-shadow: 0 24px 54px rgba(5, 5, 5, 0.6);
+  transition:
+    transform 0.4s var(--ease-editorial),
+    border-color 0.35s ease;
 }
 
 .parent-frame:hover {
   transform: translate3d(0, -5px, 0);
+  border-color: var(--green-bright);
 }
 
 .parent-frame-caption {
-  margin: 0.9rem 0.35rem 0.25rem;
+  margin: 0.95rem 0.35rem 0.25rem;
   display: flex;
   align-items: baseline;
-  gap: 0.65rem;
+  gap: 0.7rem;
 }
 
 .parent-frame-index {
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 700;
-  color: var(--red);
+  color: var(--red-bright);
   flex-shrink: 0;
 }
 
 .parent-frame-text {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--black);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--white-92);
 }
 
 /* ==========================================================================
-   5. CHRISTMAS CELEBRATION SECTION (Rich Black Showcase)
+   5. CHRISTMAS CELEBRATION SECTION (Starlit Midnight Pine)
    ========================================================================== */
 
 .celebration-section {
   position: relative;
-  background-color: var(--black);
+  background:
+    radial-gradient(circle at 50% 0%, var(--green-deep) 0%, var(--black) 70%);
   color: var(--white);
-  padding-block: clamp(5rem, 9vw, 7.5rem);
+  padding-block: clamp(5.5rem, 9.5vw, 8rem);
+  border-top: 1px solid var(--white-12);
   overflow: hidden;
 }
 
@@ -842,11 +955,11 @@ button {
 @keyframes starTwinkle {
   0%,
   100% {
-    opacity: 0.18;
+    opacity: 0.16;
     transform: scale(0.8);
   }
   50% {
-    opacity: 0.9;
+    opacity: 0.92;
     transform: scale(1.25);
   }
 }
@@ -856,14 +969,6 @@ button {
   z-index: 2;
 }
 
-.celebration-section .section-eyebrow {
-  color: var(--red);
-}
-
-.celebration-section .section-subtitle {
-  color: var(--white-75);
-}
-
 .blessings-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -871,28 +976,29 @@ button {
 }
 
 .blessing-card {
-  padding: 2rem 1.75rem;
+  padding: 2.1rem 1.8rem;
   border-radius: var(--radius-md);
-  border: 1px solid var(--white-16);
-  background-color: var(--white-08);
-  transition: transform 0.35s var(--ease-editorial), border-color 0.35s ease;
+  border: 1px solid var(--white-12);
+  background: rgba(10, 10, 10, 0.78);
+  backdrop-filter: blur(10px);
+  transition: transform 0.38s var(--ease-editorial), border-color 0.35s ease;
 }
 
 .blessing-card:hover {
-  transform: translate3d(0, -4px, 0);
-  border-color: var(--white-75);
+  transform: translate3d(0, -5px, 0);
+  border-color: var(--white-55);
 }
 
 .blessing-card--red {
-  border-top: 4px solid var(--red);
+  border-top: 3px solid var(--red-bright);
 }
 
 .blessing-card--green {
-  border-top: 4px solid var(--green);
+  border-top: 3px solid var(--green-bright);
 }
 
 .blessing-card--white {
-  border-top: 4px solid var(--white);
+  border-top: 3px solid var(--white);
 }
 
 .blessing-num {
@@ -900,13 +1006,13 @@ button {
   font-family: var(--font-serif);
   font-size: 1.35rem;
   font-weight: 700;
-  color: var(--red);
+  color: var(--red-bright);
   margin-bottom: 0.75rem;
 }
 
 .blessing-title {
   font-family: var(--font-serif);
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   font-weight: 600;
   margin: 0 0 0.7rem;
   color: var(--white);
@@ -914,57 +1020,59 @@ button {
 
 .blessing-desc {
   margin: 0;
-  font-size: 0.97rem;
-  line-height: 1.7;
-  color: var(--white-90);
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--white-75);
 }
 
 /* ==========================================================================
-   6. FINAL GREETING SECTION (Christmas Red Keepsake)
+   6. FINAL GREETING SECTION (Velvet Crimson Keepsake)
    ========================================================================== */
 
 .final-section {
   background:
-    radial-gradient(circle at 50% 0%, rgba(11, 11, 11, 0.25), transparent 55%),
-    linear-gradient(170deg, var(--red) 0%, var(--red-deep) 100%);
+    radial-gradient(circle at 50% 15%, var(--red-deep) 0%, var(--red-velvet) 48%, var(--black) 100%);
   color: var(--white);
-  padding-block: clamp(4.5rem, 9vw, 7rem) clamp(5.5rem, 10vw, 7rem);
+  padding-block: clamp(5rem, 9vw, 7.5rem) clamp(6rem, 10vw, 7.5rem);
+  border-top: 1px solid var(--white-12);
 }
 
 .final-keepsake {
-  max-width: 820px;
+  max-width: 840px;
   margin-inline: auto;
   text-align: center;
-  padding: clamp(2.2rem, 5vw, 4rem);
-  border: 2px solid var(--white-30);
+  padding: clamp(2.2rem, 5vw, 4.2rem);
+  border: 1px solid var(--white-22);
   border-radius: var(--radius-lg);
-  background-color: rgba(11, 11, 11, 0.16);
+  background: rgba(5, 5, 5, 0.48);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 32px 80px rgba(5, 5, 5, 0.65);
 }
 
 .final-eyebrow {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--white-90);
+  color: var(--white-75);
   margin-bottom: 1rem;
 }
 
 .final-thankyou {
-  font-size: clamp(1.05rem, 1.7vw, 1.22rem);
-  line-height: 1.75;
-  color: var(--white);
+  font-size: clamp(1.04rem, 1.65vw, 1.2rem);
+  line-height: 1.78;
+  color: var(--white-92);
   max-width: 60ch;
-  margin: 0 auto 1.8rem;
+  margin: 0 auto 1.85rem;
 }
 
 .final-wish-heading {
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 5vw, 3.6rem);
+  font-size: clamp(2.3rem, 5.2vw, 3.8rem);
   font-weight: 600;
-  line-height: 1.1;
-  margin: 0 0 2rem;
+  line-height: 1.08;
+  margin: 0 0 2.1rem;
   color: var(--white);
 }
 
@@ -972,21 +1080,21 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.85rem;
-  margin-bottom: 2rem;
+  gap: 0.75rem;
+  margin-bottom: 2.1rem;
 }
 
 .final-school-name {
   font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
   font-weight: 700;
   margin: 0;
   color: var(--white);
 }
 
 .final-school-tag {
-  font-size: 0.82rem;
-  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--white-75);
 }
@@ -995,7 +1103,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.9rem;
+  gap: 0.85rem;
   margin-top: 1.5rem;
 }
 
@@ -1005,9 +1113,9 @@ button {
   gap: 0.55rem;
   background-color: var(--white);
   color: var(--red-deep);
-  border: 2px solid var(--white);
+  border: 1.5px solid var(--white);
   border-radius: var(--radius-pill);
-  padding: 0.8rem 1.5rem;
+  padding: 0.85rem 1.65rem;
   font-size: 0.92rem;
   font-weight: 600;
   transition: transform 0.25s ease, background-color 0.25s ease;
@@ -1023,60 +1131,62 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  background-color: transparent;
+  background-color: rgba(5, 5, 5, 0.35);
   color: var(--white);
-  border: 2px solid var(--white-75);
+  border: 1px solid var(--white-55);
   border-radius: var(--radius-pill);
-  padding: 0.8rem 1.5rem;
-  font-size: 0.92rem;
-  font-weight: 600;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .btn-outline-white:hover,
 .btn-outline-white:focus-visible {
-  background-color: var(--white-16);
+  background-color: var(--white-12);
   border-color: var(--white);
   outline: none;
 }
 
 .final-note {
-  margin-top: 1.1rem;
-  font-size: 0.85rem;
-  color: var(--white-75);
+  margin-top: 1.2rem;
+  font-size: 0.84rem;
+  color: var(--white-55);
 }
 
 /* ==========================================================================
-   Floating Play / Pause Music Control
+   Floating Play / Pause Music Pill
    ========================================================================== */
 
 .music-player {
   position: fixed;
   right: max(1rem, env(safe-area-inset-right));
   bottom: max(1rem, env(safe-area-inset-bottom));
-  z-index: 40;
+  z-index: 45;
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
-  background-color: var(--black);
+  background-color: rgba(10, 10, 10, 0.9);
+  backdrop-filter: blur(12px);
   color: var(--white);
-  border: 2px solid var(--white);
+  border: 1px solid var(--white-55);
   border-radius: var(--radius-pill);
-  padding: 0.6rem 1.15rem 0.6rem 0.75rem;
-  box-shadow: 0 12px 32px rgba(11, 11, 11, 0.48);
-  transition: transform 0.25s ease, background-color 0.25s ease;
+  padding: 0.58rem 1.15rem 0.58rem 0.72rem;
+  box-shadow: 0 14px 34px rgba(5, 5, 5, 0.7);
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .music-player:hover,
 .music-player:focus-visible {
   transform: translate3d(0, -2px, 0);
   background-color: var(--green-deep);
+  border-color: var(--white);
   outline: none;
 }
 
 .music-player--playing {
-  border-color: var(--white);
   background-color: var(--red);
+  border-color: var(--white);
 }
 
 .music-player--playing:hover {
@@ -1160,7 +1270,8 @@ button {
   position: fixed;
   inset: 0;
   z-index: 60;
-  background-color: rgba(11, 11, 11, 0.92);
+  background-color: rgba(5, 5, 5, 0.94);
+  backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1169,7 +1280,7 @@ button {
 
 .lightbox-dialog {
   position: relative;
-  max-width: min(960px, 100%);
+  max-width: min(980px, 100%);
   max-height: 90vh;
   display: flex;
   flex-direction: column;
@@ -1183,8 +1294,8 @@ button {
   color: var(--black);
   border: none;
   border-radius: var(--radius-pill);
-  padding: 0.45rem 1rem;
-  font-size: 0.85rem;
+  padding: 0.45rem 1.05rem;
+  font-size: 0.84rem;
   font-weight: 600;
 }
 
@@ -1194,7 +1305,7 @@ button {
   width: auto;
   height: auto;
   border-radius: var(--radius-md);
-  border: 3px solid var(--white);
+  border: 2px solid var(--white-75);
   display: block;
 }
 
@@ -1207,20 +1318,10 @@ button {
 }
 
 /* ==========================================================================
-   Responsive Breakpoints (Tablet & Mobile)
+   Responsive Breakpoints
    ========================================================================== */
 
 @media (max-width: 1024px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 2.2rem;
-  }
-
-  .hero-copy {
-    align-items: center;
-    text-align: center;
-  }
-
   .memories-collage {
     column-count: 2;
   }
@@ -1243,6 +1344,10 @@ button {
 
   .parents-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .parents-quote {
+    padding: 1.2rem 1.25rem;
   }
 
   .celebration-ornaments .ornament-hanger:nth-child(n + 3) {
@@ -1269,6 +1374,7 @@ button {
   }
 
   .snowflake,
+  .hero-backdrop-img,
   .hero-star,
   .hero-cta,
   .ornament-hanger,

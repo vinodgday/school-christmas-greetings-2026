@@ -18,6 +18,7 @@ function ParentCard({ photo, index, onOpenLightbox }) {
         expectedPath={photo.expectedPath}
         aspectRatio={photo.aspectRatio}
         caption={photo.caption}
+        variant="dark"
         onOpen={onOpenLightbox}
       />
       <figcaption className="parent-frame-caption">
@@ -32,6 +33,7 @@ function ParentCard({ photo, index, onOpenLightbox }) {
 
 export function FamilyParentsSection({ onOpenLightbox }) {
   const [headerRef, headerVisible] = useReveal();
+  const [quoteRef, quoteVisible] = useReveal();
 
   return (
     <section
@@ -50,6 +52,14 @@ export function FamilyParentsSection({ onOpenLightbox }) {
           </h2>
           <p className="section-subtitle">{parentGallery.subtitle}</p>
         </header>
+
+        <blockquote
+          ref={quoteRef}
+          className={`parents-quote reveal ${quoteVisible ? 'is-visible' : ''}`}
+        >
+          <p className="parents-quote-text">{parentGallery.tributeQuote}</p>
+          <footer className="parents-quote-author">{parentGallery.tributeAuthor}</footer>
+        </blockquote>
 
         <div className="parents-gallery">
           {parentGallery.photos.map((photo, index) => (

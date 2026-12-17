@@ -10,7 +10,7 @@ export function FinalGreeting() {
   const handleShare = async () => {
     const shareUrl = window.location.href;
     const shareData = {
-      title: `${schoolInfo.name} — ${schoolInfo.tagline}`,
+      title: `${schoolInfo.name}, ${schoolInfo.subtitle} — ${schoolInfo.tagline}`,
       text: finalGreetingContent.wishHeading,
       url: shareUrl,
     };
@@ -56,7 +56,7 @@ export function FinalGreeting() {
           <div className="final-school-lockup">
             <SchoolLogo size="large" />
             <p className="final-school-name">{schoolInfo.name}</p>
-            <span className="final-school-tag">{schoolInfo.tagline}</span>
+            <span className="final-school-tag">{schoolInfo.location}</span>
           </div>
 
           <div className="final-actions">
@@ -67,6 +67,14 @@ export function FinalGreeting() {
                   : finalGreetingContent.shareButtonLabel}
               </span>
             </button>
+            <a
+              href={schoolInfo.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline-white"
+            >
+              <span>{finalGreetingContent.visitWebsiteLabel}</span>
+            </a>
             <a href="#top" className="btn-outline-white">
               <span>{finalGreetingContent.backToTopLabel}</span>
               <span aria-hidden="true">↑</span>

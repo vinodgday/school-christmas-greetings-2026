@@ -17,10 +17,17 @@ function MemoryCard({ photo, index, onOpenLightbox }) {
         label={photo.label}
         expectedPath={photo.expectedPath}
         aspectRatio={photo.aspectRatio}
-        caption={photo.caption}
+        caption={`${photo.title} — ${photo.caption}`}
+        variant="dark"
         onOpen={onOpenLightbox}
       />
-      <figcaption className="memory-caption">{photo.caption}</figcaption>
+      <figcaption className="memory-meta">
+        <div className="memory-meta-head">
+          <span className="memory-index">{photo.index}</span>
+          <h3 className="memory-title">{photo.title}</h3>
+        </div>
+        <p className="memory-caption">{photo.caption}</p>
+      </figcaption>
     </figure>
   );
 }

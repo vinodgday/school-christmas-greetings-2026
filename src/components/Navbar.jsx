@@ -2,11 +2,11 @@ import { schoolInfo } from '../data/siteContent';
 import { SchoolLogo } from './SchoolLogo';
 
 const NAV_ITEMS = [
-  { label: 'Message', href: '#christmas-message' },
-  { label: 'School Memories', href: '#school-memories' },
-  { label: 'Parents & Family', href: '#parents-family' },
+  { label: 'Letter', href: '#christmas-message' },
+  { label: 'Memories', href: '#school-memories' },
+  { label: 'Families', href: '#parents-family' },
   { label: 'Celebration', href: '#christmas-celebration' },
-  { label: 'Wishes', href: '#final-greeting' },
+  { label: 'Blessings', href: '#final-greeting' },
 ];
 
 export function Navbar() {
@@ -17,7 +17,7 @@ export function Navbar() {
           <SchoolLogo />
           <span className="nav-brand-text">
             <span className="nav-brand-name">{schoolInfo.name}</span>
-            <span className="nav-brand-tag">{schoolInfo.tagline}</span>
+            <span className="nav-brand-tag">{schoolInfo.subtitle}</span>
           </span>
         </a>
 
